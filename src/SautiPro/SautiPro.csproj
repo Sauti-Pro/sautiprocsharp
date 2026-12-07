@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net6.0;net8.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>SautiPro</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Sauti Pro</Authors>
+    <Description>.NET client for the Sauti Pro API: SMS, WhatsApp, one-time codes and scheduling.</Description>
+    <PackageTags>sms;whatsapp;otp;kenya;sautipro</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://www.sautipro.co.ke/developers</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Sauti-Pro/sautiprocsharp</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
